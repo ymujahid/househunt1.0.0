@@ -4,7 +4,7 @@ import json
 import os
 
 PORT = int(os.environ.get("PORT", 8000))
-FRONTEND_DIR = os.path.join(os.path.dirname(__file__), 'frontend')
+FRONTEND_DIR = os.path.dirname(os.path.abspath(__file__))
 
 class CustomHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
