@@ -1,0 +1,5 @@
+househunt version 1.0.0
+1. sign up
+2. start a hunt (timely feedback)
+3. hunt fee payment (transparent pricing)
+4. close the deal (reliable contract process)

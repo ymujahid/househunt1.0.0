@@ -1,0 +1,4 @@
+househunt fonts and colors
+fonts: pacifico, open sans regular
+colors: #1F4F8F, #6FB6E6, #F36C21, #6E6E6E, #ffffff
+perception: professionalism and modern elegance
